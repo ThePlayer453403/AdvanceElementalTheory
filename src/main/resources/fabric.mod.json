@@ -1,25 +1,24 @@
 {
 	"schemaVersion": 1,
-	"id": "modid",
+	"id": "advance_elemental_theory",
 	"version": "${version}",
-	"name": "Example Mod",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"name": "AdvanceElementalTheory",
+	"description": "Add ElementReaction to Minecraft!",
 	"authors": [
-		"Me!"
+		"ThePlayer453403"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"sources": "https://github.com/ThePlayer453403/AdvanceElementalTheory"
 	},
-	"license": "CC0-1.0",
+	"license": "MIT",
 	"icon": "assets/modid/icon.png",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"com.example.ExampleMod"
+			"com.theory.elemental.AdvanceElementalTheory"
 		],
 		"client": [
-			"com.example.client.ExampleModClient"
+          "com.theory.elemental.client.AdvanceElementalTheoryClient"
 		]
 	},
 	"mixins": [

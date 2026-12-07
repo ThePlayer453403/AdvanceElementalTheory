@@ -1,9 +1,9 @@
-# Example Mod
+待实现的目标：
 
-## Setup
-
-For setup instructions, please see the [Fabric Documentation page](https://docs.fabricmc.net/develop/getting-started/creating-a-project#setting-up) related to the IDE that you are using.
-
-## License
-
-This template is available under the CC0 license. Feel free to learn from it and incorporate it in your own projects.
+1. 双暴
+2. 元素附着
+3. 元素伤害加成、防御、元素精通
+4. 水火雷冰岩元素之间的反应
+5. 风元素翻译
+6. 草元素翻译
+7. 月曜、星烁反应

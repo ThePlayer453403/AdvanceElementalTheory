@@ -8,20 +8,22 @@ import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
 public class AdvanceElementalTheory implements ModInitializer {
+	/*
+		TODO: 双暴 #1
+		TODO: 元素附着 #2
+		TODO: 元素伤害加成、防御、元素精通 #3
+		TODO: 水火雷冰岩元素之间的反应 #4
+		TODO: 风元素翻译 #5
+		TODO: 草元素翻译 #6
+		TODO: 月曜、星烁反应 #7
+	 */
+	
 	public static final String MOD_ID = "advance_elemental_theory";
 
-	// This logger is used to write text to the console and the log file.
-	// It is considered best practice to use your mod id as the logger's name.
-	// That way, it's clear which mod wrote info, warnings, and errors.
 	public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
 
 	@Override
 	public void onInitialize() {
-		// This code runs as soon as Minecraft is in a mod-load-ready state.
-		// However, some things (like resources) may still be uninitialized.
-		// Proceed with mild caution.
-
-		LOGGER.info("Hello Fabric world!");
 	}
 
 	public static Identifier id(String path) {

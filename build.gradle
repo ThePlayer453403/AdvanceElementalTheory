@@ -10,6 +10,7 @@ repositories {
 	// See https://docs.gradle.org/current/userguide/declaring_repositories.html
 	// for more information about repositories.
 	maven {name = "Terraformers"; url = "https://maven.terraformersmc.com/"}
+	maven {name = "JitPack"; url = "https://jitpack.io"}
 }
 
 loom {
@@ -33,6 +34,8 @@ dependencies {
 
 	// Mod Menu
 	implementation "com.terraformersmc:modmenu:${project.modmenu_version}"
+
+	implementation "com.github.ThePlayer453403:ShowMeYourDamage:${project.showmeyourdamage_version}"
 }
 
 processResources {

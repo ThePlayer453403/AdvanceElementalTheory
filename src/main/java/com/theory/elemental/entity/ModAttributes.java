@@ -11,8 +11,8 @@ import net.minecraft.world.entity.ai.attributes.RangedAttribute;
 
 public class ModAttributes {
 
-    public static final Holder<Attribute> CRIT_DAMAGE = register("crit_damage", 0, 0, Double.MAX_VALUE, false);
-    public static final Holder<Attribute> CRIT_RATE = register("crit_rate", 0, 0, Double.MAX_VALUE, false);
+    public static final Holder<Attribute> CRIT_RATE = register("crit_rate", 0.05, 0, Double.MAX_VALUE, false);
+    public static final Holder<Attribute> CRIT_DAMAGE = register("crit_damage", 0.5, 0, Double.MAX_VALUE, false);
 
     private static Holder<Attribute> register(String name, double defaultValue, double minValue, double maxValue, boolean syncedWithClient) {
         Identifier identifier = AdvanceElementalTheory.id(name);

@@ -1,5 +1,6 @@
 package com.theory.elemental;
 
+import com.theory.elemental.entity.ModAttributes;
 import net.fabricmc.api.ModInitializer;
 
 import net.minecraft.resources.Identifier;
@@ -9,7 +10,6 @@ import org.slf4j.LoggerFactory;
 
 public class AdvanceElementalTheory implements ModInitializer {
 	/*
-		TODO: 双暴 #1
 		TODO: 元素附着 #2
 		TODO: 元素伤害加成、防御、元素精通 #3
 		TODO: 水火雷冰岩元素之间的反应 #4
@@ -19,11 +19,11 @@ public class AdvanceElementalTheory implements ModInitializer {
 	 */
 	
 	public static final String MOD_ID = "advance_elemental_theory";
-
 	public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
 
 	@Override
 	public void onInitialize() {
+		ModAttributes.register();
 	}
 
 	public static Identifier id(String path) {

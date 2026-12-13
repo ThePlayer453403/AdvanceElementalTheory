@@ -1,6 +1,8 @@
 package com.theory.elemental;
 
+import com.theory.elemental.data.ModDataAttachments;
 import com.theory.elemental.entity.ModAttributes;
+import com.theory.elemental.item.ModItems;
 import net.fabricmc.api.ModInitializer;
 
 import net.minecraft.resources.Identifier;
@@ -24,6 +26,9 @@ public class AdvanceElementalTheory implements ModInitializer {
 	@Override
 	public void onInitialize() {
 		ModAttributes.register();
+		ModDataAttachments.register();
+
+		ModItems.register();
 	}
 
 	public static Identifier id(String path) {

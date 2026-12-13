@@ -1,0 +1,6 @@
+{
+	"parent": "advance_elemental_theory:item/elemental_pearl",
+	"textures": {
+		"0": "advance_elemental_theory:item/elemental_pearl_6"
+	}
+}

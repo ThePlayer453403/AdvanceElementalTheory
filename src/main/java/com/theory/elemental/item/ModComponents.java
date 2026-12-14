@@ -15,5 +15,5 @@ public class ModComponents {
             DataComponentType.<Integer>builder().persistent(Codec.INT).networkSynchronized(ByteBufCodecs.INT).build()
     );
 
-    protected static void register() {}
+    public static void register() {}
 }

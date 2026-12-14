@@ -2,9 +2,9 @@ package com.theory.elemental;
 
 import com.theory.elemental.data.ModDataAttachments;
 import com.theory.elemental.entity.ModAttributes;
+import com.theory.elemental.item.ModComponents;
 import com.theory.elemental.item.ModItems;
 import net.fabricmc.api.ModInitializer;
-
 import net.minecraft.resources.Identifier;
 
 import org.slf4j.Logger;
@@ -29,6 +29,9 @@ public class AdvanceElementalTheory implements ModInitializer {
 		ModDataAttachments.register();
 
 		ModItems.register();
+		ModComponents.register();
+
+		LOGGER.info("Advanced Elemental Theory Has Successfully Loaded!");
 	}
 
 	public static Identifier id(String path) {

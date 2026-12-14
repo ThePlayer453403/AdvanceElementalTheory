@@ -34,7 +34,7 @@ dependencies {
 
 	// Mod Menu
 	implementation "com.terraformersmc:modmenu:${project.modmenu_version}"
-
+	implementation 'com.github.ThePlayer453403:SunsettiaLib:-SNAPSHOT'
 	implementation "com.github.ThePlayer453403:ShowMeYourDamage:${project.showmeyourdamage_version}"
 }
 

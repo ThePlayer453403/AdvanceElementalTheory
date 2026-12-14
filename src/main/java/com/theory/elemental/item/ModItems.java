@@ -1,10 +1,12 @@
 package com.theory.elemental.item;
 
 import com.theory.elemental.AdvanceElementalTheory;
+import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
 
 import java.util.function.Function;
@@ -18,10 +20,12 @@ public class ModItems {
         return item;
     }
 
-    public static void register() {}
+    public static void register() {
+        CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.OP_BLOCKS).register(tab -> tab.accept(ELEMENTAL_PEARL));
+    }
 
     public static class ModItemIds {
-        public static ResourceKey<Item> ELEMENTAL_PEARL = create("elemental_pearl");
+        public static final ResourceKey<Item> ELEMENTAL_PEARL = create("elemental_pearl");
 
         public static ResourceKey<Item> create(String name) {
             return ResourceKey.create(Registries.ITEM, AdvanceElementalTheory.id(name));

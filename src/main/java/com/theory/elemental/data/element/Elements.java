@@ -5,7 +5,7 @@ import net.minecraft.util.StringRepresentable;
 import org.jspecify.annotations.NonNull;
 
 public enum Elements implements StringRepresentable {
-    PYRO, HYDRO, DENDRO, ELECTRO, ANEMO, CRYO, GEO;
+    PYRO, HYDRO, DENDRO, ELECTRO, ANEMO, CRYO, GEO, PHYSICS;
 
     @Override
     public @NonNull String getSerializedName() {
